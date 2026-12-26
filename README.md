@@ -8,7 +8,7 @@ The site is installed already and opens signed in as `admin`. Writes stay in thi
 
 Worker name: `p8-wordpress`
 
-Attach `p8-wordpress.addis.gg` in the Cloudflare dashboard. The domain is not in wrangler config.
+Attach `p8-wordpress.addisresearch.com` in the Cloudflare dashboard. The domain is not in wrangler config.
 
 Workers Builds, from the repository root, production branch `main`:
 
